@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@keyframes mak-conveyor-left {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes mak-conveyor-right {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0%, 0, 0);
+  }
+}
+
+@keyframes mak-fish-bob {
+  0%, 100% {
+    transform: translate3d(0, -4px, 0) rotate(-2.5deg) scale(1);
+  }
+  25% {
+    transform: translate3d(4px, 2px, 0) rotate(2deg) scale(1.02, 0.98);
+  }
+  50% {
+    transform: translate3d(0, 4px, 0) rotate(3deg) scale(1);
+  }
+  75% {
+    transform: translate3d(-3px, -1px, 0) rotate(-1.5deg) scale(0.99, 1.02);
+  }
+}
+
+@keyframes mak-tail-wag {
+  0%, 100% {
+    transform: rotate(-12deg) scaleX(0.92);
+  }
+  50% {
+    transform: rotate(12deg) scaleX(1.05);
+  }
+}
+
+@keyframes mak-fin-flutter {
+  0%, 100% {
+    transform: rotate(-9deg) scaleY(0.94);
+  }
+  50% {
+    transform: rotate(11deg) scaleY(1.06);
+  }
+}
+
+@keyframes mak-bubble-float {
+  0% {
+    transform: translate3d(0, 18px, 0) scale(0.85);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.55;
+  }
+  80% {
+    opacity: 0.4;
+  }
+  100% {
+    transform: translate3d(12px, -90px, 0) scale(1.1);
+    opacity: 0;
+  }
+}
+
+.animate-mak-gen-left-up {
+  animation: mak-conveyor-left 34s linear infinite;
+  will-change: transform;
+}
+
+.animate-mak-fish-right-down {
+  animation: mak-conveyor-right 28s linear infinite;
+  will-change: transform;
+}
+
+.animate-mak-fish-bob {
+  animation: mak-fish-bob 1.35s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-mak-tail-wag {
+  animation: mak-tail-wag 0.48s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-mak-fin-flutter {
+  animation: mak-fin-flutter 0.68s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-mak-bubble {
+  animation: mak-bubble-float 7s ease-in infinite;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

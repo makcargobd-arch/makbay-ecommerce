@@ -1,0 +1,8 @@
+{
+  "name": "MakBay — Mak Power Generator & Ornamental Fish Farm",
+  "description": "Official e-commerce and corporate platform for Mak International (makbay.com): Mak Power Generator (5 kW–400 kW Ricardo, Cummins, Perkins diesel generators) and Mak Ornamental Fish Farm in Dhaka & Dinajpur, Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
